@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Burawi Ben Ammar — Product &amp; engineering</title>
-  <meta name="description" content="I build software for daily operations and lead product and engineering teams. Explore my work in logistics, education and retail.">
+  <meta name="description" content="Burawi Ben Ammar builds delivery, retail and education software. See how he led product and technology at Armada in Kuwait and built Wassala in Tunisia.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Burawi Ben Ammar — Product &amp; engineering">
-  <meta property="og:description" content="I build software for the people who dispatch orders, teach live classes and run shops. See my work at Armada, TakiAcademy and Tildah.">
+  <meta property="og:description" content="From leading a 19-person team in Kuwait to building a delivery platform solo in Tunisia. Explore Armada, Wassala and Majenna Collection.">
   <link rel="canonical" href="https://burawi.github.io/">
   <meta property="og:url" content="https://burawi.github.io/">
   <meta property="og:image" content="https://burawi.github.io/assets/burawi.jpg">
@@ -16,6 +16,20 @@
   <meta name="theme-color" content="#faf9f5">
   <link rel="icon" href="assets/bb.svg">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .story{margin-top:40px;border-bottom:1px solid var(--rule)}
+    .story h3{margin-bottom:14px}
+    .story details{border-top:1px solid var(--rule)}
+    .story summary{display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;list-style:none;font-size:clamp(17px,1.7vw,21px);font-weight:650;letter-spacing:-.025em;line-height:1.35;padding:18px 0}
+    .story summary::-webkit-details-marker{display:none}
+    .story summary::after{content:"";width:14px;height:14px;flex:none;background:linear-gradient(var(--blue),var(--blue)) center/100% 2px no-repeat,linear-gradient(var(--blue),var(--blue)) center/2px 100% no-repeat}
+    .story [open] summary::after{background-size:100% 2px,0 0}
+    .story summary:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+    .story summary:hover{color:#2844e8}
+    .story p{max-width:73ch;color:#3a3c45;line-height:1.65;font-weight:450;padding-bottom:16px}
+    .story p:last-child{padding-bottom:24px}
+    @media(max-width:740px){.story{margin-top:30px}}
+  </style>
 </head>
 <body id="top">
   <svg width="0" height="0" class="symbols" aria-hidden="true">
@@ -26,7 +40,7 @@
   <header>
     <a href="#top" aria-label="Burawi Ben Ammar home"><img src="assets/bb.svg" width="54" height="36" alt=""></a>
     <nav aria-label="Main">
-      <a href="#work">Case studies</a>
+      <a href="#work">Work</a>
       <a href="#projects">Projects</a>
       <a class="button dark" href="https://github.com/burawi"><svg class="github" aria-hidden="true"><use href="#git"/></svg> GitHub</a>
     </nav>
@@ -35,8 +49,8 @@
     <section class="intro" aria-labelledby="intro-title">
       <p class="role">Burawi Ben Ammar</p>
       <div class="pitch">
-        <h1 id="intro-title">I build software your team uses every day<span>.</span></h1>
-        <p class="bio">I lead product and engineering teams. My work helps people dispatch orders, teach live classes and track sales at the till.</p>
+        <h1 id="intro-title">I build software and lead the teams behind it<span>.</span></h1>
+        <p class="bio">At Armada in Kuwait, I led a team of 19. In Tunisia, I built a delivery platform on my own. I help businesses decide what to build and get it into people’s hands.</p>
         <div class="actions">
           <a class="button" href="https://www.linkedin.com/in/burawi-ben-ammar/">Message me on LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
           <a href="#work">Case studies <svg aria-hidden="true"><use href="#down"/></svg></a>
@@ -49,38 +63,54 @@
       </div>
     </section>
     <section id="work" aria-labelledby="cases-title">
-      <h2 id="cases-title">Products and teams</h2>
+      <h2 id="cases-title">Selected work</h2>
       <div class="cases">
         <article>
-          <p class="label">Logistics · Kuwait</p>
+          <p class="label">Kuwait · Dec 2022 – Aug 2026</p>
           <h3>Armada Delivery Solutions</h3>
-          <p>My team worked on merchant and driver apps and the internal software operations staff used to follow each order.</p>
-          <p class="evidence">I was Head of Engineering, then Head of Product &amp; Technology. I led <strong>19 people</strong> (13 developers, 4 product managers and 2 designers).</p>
+          <p>I returned to Armada as Head of Engineering and later became Head of Product &amp; Technology. I started with three developers and went on to lead <strong>19 people</strong> across engineering, product and design.</p>
+          <p class="evidence">We rebuilt the merchant app, driver app, operations dashboard and website. We also resolved technical barriers to expansion into <strong>Saudi Arabia</strong>.</p>
         </article>
         <article>
-          <p class="label">Education · 2014–2018</p>
-          <h3>TakiAcademy</h3>
-          <p>As technical co-founder, I built tools for instructors to teach live classes and run exams. I also developed the platform’s payments and analytics features.</p>
-          <p class="evidence">By the time I left in 2018, the platform had <strong>60 instructors</strong> and <strong>5,000 subscriptions</strong>.</p>
+          <p class="label">Sousse · Since March 2026</p>
+          <h3>Wassala</h3>
+          <p>I built and launched a delivery platform for local merchants. I used AI tools to handle design, development and deployment myself, across <strong>three mobile apps</strong>, a web app and the backend.</p>
+          <p class="evidence">For about a week in October 2026, merchants and drivers handled <strong>over 60 orders a day</strong> through Wassala.</p>
         </article>
         <article>
-          <p class="label">Retail · Tildah</p>
-          <h3>Majenna POS</h3>
-          <p>I founded Tildah and was the primary developer of Majenna, a point-of-sale system for retailers, cafés and restaurants.</p>
-          <p class="evidence">I built the features owners used to manage their product catalogue and <strong>analyse sales</strong>.</p>
+          <p class="label">Retail, hospitality &amp; healthcare</p>
+          <h3>Majenna Collection</h3>
+          <p>I founded Tildah and built its original point-of-sale software. I later used AI to develop Majenna into <strong>six desktop apps</strong> and a mobile companion for business owners.</p>
+          <p class="evidence">A shop can process a return, a café can close a table and a clinic can book a visit. Owners can check sales and stock alerts <strong>from their phones</strong>.</p>
         </article>
       </div>
+      <div class="story">
+        <h3>Inside Armada</h3>
+        <details>
+          <summary>How we changed the way the team worked</summary>
+          <p>I introduced a six-stage hiring process and recruited engineers from Tunisia, Türkiye, Egypt and Morocco. We moved planning and documentation into Notion, assigned clear owners and linked sprint planning to quarterly goals.</p>
+          <p>We first assigned three people to each project. With AI-assisted development, individual engineers could take ownership of entire projects. We brought work forward from later years of the roadmap, completing some projects in one or two months.</p>
+        </details>
+        <details>
+          <summary>How partners connected their apps to Armada</summary>
+          <p>We fixed integration issues with Foodics and Shopify. We then built Integrator Studio so partners could register their own applications and connect them to Armada. Our team also built Armada Now for consumers, a mobile app for merchants and a global shipping product.</p>
+        </details>
+        <details>
+          <summary>How we estimated delivery times on Kuwait’s roads</summary>
+          <p>Route estimates were a major operating expense. Our team built a model called <span lang="ar" dir="rtl">اتجاهات</span> to explore whether we could estimate travel times using our own delivery history. We trained it on past driver routes in Kuwait and accounted for the date, day of the week and time of day.</p>
+        </details>
+      </div>
       <div class="more-work">
-        <h3>Wassala</h3>
-        <p>In Sousse, Tunisia, I built a B2B delivery product with three mobile apps, a web app and a backend. For roughly one week in October 2026, Wassala handled <strong>over 60 orders a day</strong>.</p>
+        <h3>TakiAcademy</h3>
+        <p>As technical co-founder, I turned a teacher’s YouTube lessons into a platform for booking live classes, taking exams and managing payments. By the time I left in 2018, it had <strong>60 instructors</strong> and <strong>5,000 subscriptions</strong>.</p>
         <h3>Think-it</h3>
         <p>In 2022, I contributed to BMW GAIA-X Connectors as a senior frontend developer at Think-it. I then led the development team on Elona.</p>
       </div>
     </section>
     <section class="contact" aria-labelledby="contact-title">
       <div>
-        <h2 id="contact-title">Which step slows your team down?</h2>
-        <p>If you run a business in Qatar or the UAE, tell me who handles that step and what happens next. I can help you scope an operations product, build it or lead the team delivering it.</p>
+        <h2 id="contact-title">Where does work slow down?</h2>
+        <p>If you run a business in Qatar or the UAE, tell me about one order, booking or payment that takes too many steps. I can map out a first release, build it or lead your team through delivery.</p>
         <p>Introducing us? A short LinkedIn message about the business and the problem is enough.</p>
       </div>
       <a class="button" href="https://www.linkedin.com/in/burawi-ben-ammar/">Message me on LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>

@@ -1,193 +1,665 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Burawi Ben Ammar — I build teams and help companies grow</title>
-  <meta name="description" content="I build teams and help companies grow. I led 19 people at Armada and helped grow TakiAcademy to 60 instructors and 5,000 subscriptions.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Burawi Ben Ammar — I build teams and help companies grow">
-  <meta property="og:description" content="I build teams and help companies grow. I led 19 people at Armada and helped grow TakiAcademy to 60 instructors and 5,000 subscriptions.">
-  <link rel="canonical" href="https://burawi.github.io/">
-  <meta property="og:url" content="https://burawi.github.io/">
-  <meta property="og:image" content="https://burawi.github.io/assets/burawi.jpg">
-  <meta property="og:image:alt" content="Burawi Ben Ammar">
-  <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#faf9f5">
-  <link rel="icon" href="assets/bb.svg">
-  <link rel="stylesheet" href="style.css">
-  <link rel="alternate" hreflang="en" href="https://burawi.github.io/">
-  <link rel="alternate" hreflang="ar" href="https://burawi.github.io/ar.html">
-  <script src="site.js" defer></script>
-</head>
-<body id="top">
-  <svg width="0" height="0" class="symbols" aria-hidden="true">
-    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
-    <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8"/></symbol>
-    <symbol id="link" viewBox="0 0 24 24"><path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2"/></symbol>
-  </svg>
-  <header>
-    <a href="#top" aria-label="Burawi Ben Ammar home"><img src="assets/bb.svg" width="54" height="36" alt=""></a>
-    <nav aria-label="Main">
-      <a href="#work">Work</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <a class="language" href="ar.html" hreflang="ar" lang="ar">العربية</a>
-    </nav>
-  </header>
-  <main>
-    <section class="intro" aria-labelledby="intro-title">
-      <p class="role">Burawi Ben Ammar</p>
-      <div class="pitch">
-        <h1 id="intro-title">I build teams and help companies grow<span>.</span></h1>
-        <p class="bio">At Armada, I started with three developers and went on to lead 19 people across engineering, product and design. As technical co-founder of TakiAcademy, I helped turn one teacher’s YouTube lessons into a school with 60 instructors.</p>
-        <div class="actions">
-          <a class="button" href="#work">See my work <svg aria-hidden="true"><use href="#down"/></svg></a>
-          <a href="https://www.linkedin.com/in/burawi-ben-ammar/" aria-label="Contact me on LinkedIn">LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
-        </div>
-        <a class="refer" href="#contact">Introduce me to someone</a>
-      </div>
-      <div class="portrait">
-        <img src="assets/burawi.jpg" width="460" height="460" alt="Burawi Ben Ammar">
-        <svg class="rays" viewBox="0 0 90 88" aria-hidden="true"><path d="M10 47 21 5m8 55L65 24M45 78l38-9"/></svg>
-        <svg class="loop" viewBox="0 0 155 105" aria-hidden="true"><path d="M5 41C35 109 102 87 78 53S22 100 148 10m-38 4 39-6-12 35"/></svg>
-      </div>
-    </section>
-    <section id="work" aria-labelledby="cases-title">
-      <h2 id="cases-title">Selected work</h2>
-      <nav class="work-nav" aria-labelledby="cases-title">
-        <a href="#armada">Armada</a>
-        <a href="#majenna">Majenna Collection</a>
-        <a href="#wassala">Wassala</a>
-        <a href="#think-it">Think-it</a>
-        <a href="#takiacademy">TakiAcademy</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Burawi Ben Ammar — I build products and the teams behind them</title>
+    <meta
+      name="description"
+      content="I build products and the teams behind them. I led 19 people at Armada and helped grow TakiAcademy to 60 instructors and 5,000 subscriptions."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Burawi Ben Ammar — I build products and the teams behind them" />
+    <meta
+      property="og:description"
+      content="I build products and the teams behind them. I led 19 people at Armada and helped grow TakiAcademy to 60 instructors and 5,000 subscriptions."
+    />
+    <link rel="canonical" href="https://burawi.github.io/" />
+    <meta property="og:url" content="https://burawi.github.io/" />
+    <meta property="og:image" content="https://burawi.github.io/assets/burawi.jpg" />
+    <meta property="og:image:alt" content="Burawi Ben Ammar" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#faf9f5" />
+    <link rel="icon" href="assets/bb.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="alternate" hreflang="en" href="https://burawi.github.io/" />
+    <link rel="alternate" hreflang="ar" href="https://burawi.github.io/ar.html" />
+    <script src="site.js" defer></script>
+  </head>
+  <body id="top">
+    <svg width="0" height="0" class="symbols" aria-hidden="true">
+      <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8" /></symbol>
+      <symbol id="link" viewBox="0 0 24 24">
+        <path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2" />
+      </symbol>
+    </svg>
+    <header>
+      <a href="#top" aria-label="Burawi Ben Ammar home">
+        <img src="assets/bb.svg" width="54" height="36" alt="" />
+      </a>
+      <nav aria-label="Main">
+        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a class="language" href="ar.html" hreflang="ar" lang="ar">العربية</a>
       </nav>
-      <div class="cases">
-        <article id="armada" aria-labelledby="armada-title">
-          <h3 id="armada-title"><a class="permalink" href="#armada">Armada <svg aria-hidden="true"><use href="#link"/></svg></a></h3>
-          <p>I introduced a hiring process, recruited engineers across <strong>four countries</strong> and gave them ownership of entire projects. Our team cleared the technical barriers to expanding into Saudi Arabia.</p>
-        </article>
-        <article id="majenna" aria-labelledby="majenna-title">
-          <h3 id="majenna-title"><a class="permalink" href="#majenna">Majenna Collection <svg aria-hidden="true"><use href="#link"/></svg></a></h3>
-          <p>I founded Tildah and built its first point-of-sale product. I later expanded it into <strong>Majenna Collection</strong>, a suite for retail, hospitality and healthcare.</p>
-        </article>
-        <article id="wassala" aria-labelledby="wassala-title">
-          <h3 id="wassala-title"><a class="permalink" href="#wassala">Wassala <svg aria-hidden="true"><use href="#link"/></svg></a></h3>
-          <p>I built and launched Wassala on my own in Sousse. Orders rose from about 15 a day in May 2026 to <strong>over 60 a day</strong> for about a week in October 2026.</p>
-        </article>
-        <article id="think-it" aria-labelledby="think-it-title">
-          <h3 id="think-it-title"><a class="permalink" href="#think-it">Think-it <svg aria-hidden="true"><use href="#link"/></svg></a></h3>
-          <p>I worked on BMW’s GAIA-X Connectors as a senior frontend developer, then <strong>led Elona’s development team</strong>.</p>
-        </article>
-        <article id="takiacademy" aria-labelledby="takiacademy-title">
-          <h3 id="takiacademy-title"><a class="permalink" href="#takiacademy">TakiAcademy <svg aria-hidden="true"><use href="#link"/></svg></a></h3>
-          <p>As technical co-founder, I helped turn one teacher’s YouTube lessons into a school. By the time I left in 2018, we had <strong>60 instructors</strong> and <strong>5,000 subscriptions</strong>.</p>
-        </article>
-      </div>
-      <h3 class="milestone-title">Milestones</h3>
-      <div class="milestones">
-        <div class="demo">
-          <p>Dec 2022 – Aug 2026</p>
-          <h4>Armada</h4>
-          <ol>
-            <li><strong>Start</strong><p>I returned to Armada in Kuwait as Head of Engineering with three developers.</p></li>
-            <li><strong>Hiring</strong><p>I introduced six hiring stages and recruited in Tunisia, Türkiye, Egypt and Morocco.</p></li>
-            <li><strong>Leadership</strong><p>As Head of Product &amp; Technology, I led 19 people across three disciplines.</p></li>
-          </ol>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="intro-title">
+        <p class="role">Burawi Ben Ammar</p>
+        <div class="pitch">
+          <h1 id="intro-title">
+            I build products
+            <br />
+            and the
+            <u>teams</u>
+            <br />
+            behind them<span>.</span>
+          </h1>
+          <p class="bio">
+            I co-founded TakiAcademy, led a team of 19 at Armada and launched Wassala on my own.
+          </p>
+          <div class="actions">
+            <a href="#contact" class="button">
+              Let’s talk
+              <svg aria-hidden="true"><use href="#down" /></svg>
+            </a>
+            <a href="#work">See my work</a>
+          </div>
         </div>
-        <div class="demo">
-          <p>From Tildah to Majenna</p>
-          <h4>Majenna Collection</h4>
-          <ol>
-            <li><strong>Founding</strong><p>I founded Tildah and built its first point-of-sale product.</p></li>
-            <li><strong>Expansion</strong><p>I took that work beyond retail into hospitality and healthcare.</p></li>
-            <li><strong>Today</strong><p>I developed the suite into six desktop apps and a mobile companion.</p></li>
-          </ol>
+        <div class="portrait">
+          <img src="assets/burawi.jpg" width="460" height="460" alt="Burawi Ben Ammar" />
+          <svg class="rays" viewBox="0 0 90 88" aria-hidden="true">
+            <path d="M10 47 21 5m8 55L65 24M45 78l38-9" />
+          </svg>
+          <svg class="loop" viewBox="0 0 155 105" aria-hidden="true">
+            <path d="M5 41C35 109 102 87 78 53S22 100 148 10m-38 4 39-6-12 35" />
+          </svg>
         </div>
-        <div class="demo">
-          <p>Sousse · 2026</p>
-          <h4>Wassala</h4>
-          <ol>
-            <li><strong>March</strong><p>I started Wassala in Sousse, handling design, development and deployment myself.</p></li>
-            <li><strong>May</strong><p>Local merchants and drivers handled about 15 orders a day through Wassala.</p></li>
-            <li><strong>October</strong><p>For about a week, daily orders exceeded 60.</p></li>
-          </ol>
+      </section>
+      <section id="work" aria-labelledby="cases-title">
+        <nav class="logos" aria-label="Explore my work">
+          <a href="#armada"><img class="mark armada" src="assets/armada.svg" alt="Armada" /></a>
+          <a href="#takiacademy"><img class="mark taki" src="assets/taki.svg" alt="TakiAcademy" /></a>
+          <a href="#think-it"><img class="mark think" src="assets/think.svg" alt="Think-it" /></a>
+          <a href="#majenna"><img class="mark majenna" src="assets/majenna.svg" alt="Majenna" /></a>
+          <a href="#wassala"><img class="mark wassala" src="assets/wassala.webp" alt="Wassala" /></a>
+        </nav>
+        <h2 id="cases-title">Selected work</h2>
+        <article class="chapter" id="armada">
+          <div class="words">
+            <a class="brand" href="#armada">
+              <img class="mark armada" src="assets/armada.svg" alt="Armada" />
+            </a>
+            <div class="position">Kuwait · 2019 and 2022–2026</div>
+            <h3>
+              From 3 developers to a team of
+              <em>19.</em>
+            </h3>
+            <p>
+              I returned to Armada, hired across four countries and gave engineers ownership of entire
+              projects. Our team cleared the technical barriers to expansion into Saudi Arabia.
+            </p>
+            <ol class="career">
+              <li>
+                <b>2019</b>
+                Developer
+              </li>
+              <li>
+                <b>2022</b>
+                Head of Engineering
+              </li>
+              <li>
+                <b>Later</b>
+                Head of Product & Technology
+              </li>
+            </ol>
+          </div>
+          <div class="stage">
+            <div class="geo">
+              <img src="assets/team-map.svg" alt="" />
+              <span class="pin" style="left: 19%; top: 58%; --delay: 0s">Morocco</span>
+              <span class="pin" style="left: 38.7%; top: 52%; --delay: 0.09s">Tunisia</span>
+              <span class="pin" style="left: 67%; top: 73%; --delay: 0.18s">Egypt</span>
+              <span class="pin" style="left: 76%; top: 37%; --delay: 0.27s">Türkiye</span>
+            </div>
+            <div class="staff">
+              <div class="faces" aria-hidden="true">
+                <i style="--i: 0"></i>
+                <i style="--i: 1"></i>
+                <i style="--i: 2"></i>
+                <i style="--i: 3"></i>
+                <i style="--i: 4"></i>
+                <i style="--i: 5"></i>
+                <i style="--i: 6"></i>
+                <i style="--i: 7"></i>
+                <i style="--i: 8"></i>
+                <i style="--i: 9"></i>
+                <i style="--i: 10"></i>
+                <i style="--i: 11"></i>
+                <i style="--i: 12"></i>
+                <i style="--i: 13"></i>
+                <i style="--i: 14"></i>
+                <i style="--i: 15"></i>
+                <i style="--i: 16"></i>
+                <i style="--i: 17"></i>
+                <i style="--i: 18"></i>
+              </div>
+              <div class="legend">
+                <b>13</b>
+                developers ·
+                <b>4</b>
+                product managers ·
+                <b>2</b>
+                designers
+              </div>
+            </div>
+          </div>
+        </article>
+        <div class="story">
+          <h4>Inside Armada</h4>
+          <details>
+            <summary>How I gave engineers ownership</summary>
+            <p>
+              We used to assign three people to each project. I put individual engineers in charge of whole
+              projects and we tied sprint plans to quarterly goals. We finished some projects in one or two
+              months, ahead of our original roadmap.
+            </p>
+          </details>
+          <details>
+            <summary>How we helped partners work independently</summary>
+            <p>
+              We fixed integration issues with Foodics and Shopify, then made it possible for partners to
+              connect their own apps to Armada.
+            </p>
+          </details>
+          <details>
+            <summary>How we estimated delivery times on Kuwait’s roads</summary>
+            <p>
+              Route estimates were a major operating expense. Our team built a model called
+              <span lang="ar" dir="rtl">اتجاهات</span>
+              to explore whether we could estimate travel times using our own delivery history. We trained it
+              on past driver routes in Kuwait and accounted for the date, day of the week and time of day.
+            </p>
+          </details>
         </div>
-      </div>
-      <div class="story">
-        <h3>Inside Armada</h3>
-        <details>
-          <summary>How I gave engineers ownership</summary>
-          <p>We used to assign three people to each project. I put individual engineers in charge of whole projects and we tied sprint plans to quarterly goals. We finished some projects in one or two months, ahead of our original roadmap.</p>
-        </details>
-        <details>
-          <summary>How we helped partners work independently</summary>
-          <p>We fixed integration issues with Foodics and Shopify, then made it possible for partners to connect their own apps to Armada.</p>
-        </details>
-        <details>
-          <summary>How we estimated delivery times on Kuwait’s roads</summary>
-          <p>Route estimates were a major operating expense. Our team built a model called <span lang="ar" dir="rtl">اتجاهات</span> to explore whether we could estimate travel times using our own delivery history. We trained it on past driver routes in Kuwait and accounted for the date, day of the week and time of day.</p>
-        </details>
-      </div>
-    </section>
-    <section id="projects">
-      <div class="heading"><h2>Personal projects</h2><a href="https://github.com/burawi?tab=repositories">All repositories <svg aria-hidden="true"><use href="#out"/></svg></a></div>
-      <div class="projects">
-        <div>
-          <a href="https://burawi.github.io/munfasil/">
-            <div class="art type" aria-hidden="true"><span dir="rtl" lang="ar">أ ب ت</span></div>
-            <h3>Munfasil <svg aria-hidden="true"><use href="#out"/></svg></h3>
-            <p>A non-cursive Arabic typeface. Each letter keeps the same shape wherever it appears in a word.</p>
+        <article class="chapter" id="takiacademy">
+          <div class="words">
+            <a class="brand" href="#takiacademy">
+              <img class="mark taki" src="assets/taki.svg" alt="TakiAcademy" />
+            </a>
+            <div class="position">Technical co-founder · Tunisia</div>
+            <h3>
+              It started with
+              <em>one teacher</em>
+              on YouTube.
+            </h3>
+            <p>
+              My co-founder needed a way for students to book live lessons. I built the classroom, exams,
+              payments and analytics. By the time I left in 2018, 60 instructors were teaching on the
+              platform.
+            </p>
+          </div>
+          <div class="stage">
+            <div class="lesson" dir="ltr" aria-hidden="true">
+              <div class="video">
+                <span>● &nbsp; LIVE</span>
+                <svg viewBox="0 0 320 180">
+                  <path stroke="#fff9" stroke-width="1.4" d="M15 115H305M160 10V168" />
+                  <path
+                    class="curve"
+                    pathLength="1"
+                    stroke="#ffdb81"
+                    stroke-width="4"
+                    d="M45 15Q160 282 275 15"
+                  />
+                  <g fill="#ffdb81" stroke="none">
+                    <circle cx="102" cy="115" r="5" />
+                    <circle cx="218" cy="115" r="5" />
+                  </g>
+                </svg>
+                <b>y = x² − 1</b>
+                <div class="playbar"></div>
+              </div>
+              <div class="test">✓ &nbsp; x = ±1</div>
+              <div class="chat" lang="ar" dir="rtl">فهمت الآن!</div>
+            </div>
+            <div class="counts">
+              <div>
+                <b>60</b>
+                instructors
+              </div>
+              <div>
+                <b>5,000</b>
+                subscriptions
+              </div>
+            </div>
+          </div>
+        </article>
+        <article class="chapter" id="majenna">
+          <div class="words">
+            <a class="brand" href="#majenna">
+              <img class="mark majenna" src="assets/majenna.svg" alt="Majenna" />
+            </a>
+            <div class="position">Founder · Tildah</div>
+            <h3>
+              One checkout grew into
+              <em>six apps.</em>
+            </h3>
+            <p>
+              I founded Tildah and built Majenna POS. A café needs table orders. A clothing store needs sizes
+              and exchanges. I built six desktop apps and a mobile companion around those differences.
+            </p>
+            <div class="tildah">
+              <img src="assets/tildah.png" alt="" />
+              Tildah
+            </div>
+          </div>
+          <div class="stage">
+            <div class="device">
+              <button class="zoom" aria-label="Enlarge screenshot">
+                <img id="screen" src="assets/SS-fr.webp" alt="Fast food" />
+                <span>⤢</span>
+              </button>
+            </div>
+            <div class="picker" role="group" aria-label="Explore the apps">
+              <button type="button" data-screen="assets/SS-fr.webp" aria-pressed="true">Fast food</button>
+              <button type="button" data-screen="assets/Saloons-fr.webp" aria-pressed="false">Cafés</button>
+              <button type="button" data-screen="assets/Markets-fr.webp" aria-pressed="false">
+                Groceries
+              </button>
+              <button type="button" data-screen="assets/Stores-fr.webp" aria-pressed="false">Retail</button>
+              <button type="button" data-screen="assets/Doktoor-fr.webp" aria-pressed="false">Clinics</button>
+              <button type="button" data-screen="assets/Fawatir-fr.webp" aria-pressed="false">
+                Invoicing
+              </button>
+            </div>
+            <small class="caption">Demo data · French interface · Select a screen to enlarge</small>
+            <dialog>
+              <button autofocus>Close ×</button>
+              <img alt="" />
+            </dialog>
+          </div>
+        </article>
+        <article class="chapter" id="wassala">
+          <div class="words">
+            <a class="brand" href="#wassala">
+              <img class="mark wassala" src="assets/wassala.webp" alt="Wassala" />
+            </a>
+            <div class="position">Solo founder · Sousse, Tunisia</div>
+            <h3>
+              From zero to
+              <em>60+ orders</em>
+              a day.
+            </h3>
+            <p>
+              I designed, built and launched Wassala in Sousse in 2026. Merchants and drivers handled around
+              15 orders a day in May. For about a week in October, daily orders topped 60.
+            </p>
+          </div>
+          <div class="stage">
+            <svg
+              class="streets"
+              aria-hidden="true"
+              viewBox="0 0 580 360"
+              preserveAspectRatio="xMidYMid slice"
+            >
+              <defs>
+                <pattern
+                  id="blocks"
+                  width="125"
+                  height="90"
+                  patternUnits="userSpaceOnUse"
+                  patternTransform="rotate(-24)"
+                >
+                  <path stroke="#fffaf1" stroke-width="6" d="M0 0H125V90H0ZM50 0V90M50 55H125" />
+                </pattern>
+              </defs>
+              <rect width="580" height="360" fill="url(#blocks)" stroke="none" />
+              <path
+                stroke="#fffaf1"
+                stroke-width="13"
+                d="M-10 195L422 3M166 360L435 20M48 0L217 366M0 312L498 92"
+              />
+              <path
+                stroke="#fffaf1"
+                stroke-width="10"
+                fill="#abdffe"
+                d="M318 -20Q385 35 400 110T462 205L485 235L438 270L487 319L524 287L615 378V-20Z"
+              />
+              <path
+                id="road"
+                pathLength="1"
+                stroke="#304eff"
+                stroke-linejoin="round"
+                stroke-width="7"
+                d="M95 238L164 207L151 177L298 112L369 81L390 128L346 148L380 225L327 249"
+              />
+              <circle cx="95" cy="238" r="11" fill="white" stroke="#304eff" stroke-width="6" />
+              <circle cx="327" cy="249" r="12" fill="#304eff" stroke="white" stroke-width="5" />
+              <g id="rider" transform="translate(327 249)">
+                <circle r="21" fill="#18191e" stroke="white" stroke-width="3" />
+                <path stroke="white" stroke-width="2" d="M-10 -6h13V5H-10ZM3 -3H8l3 4v4H3M-7 7h2m10 0h2" />
+              </g>
+            </svg>
+            <span class="city">Sousse</span>
+            <span class="sim">Illustrative route</span>
+            <div class="counts" dir="ltr">
+              <div>
+                <b>≈15</b>
+                May 2026
+              </div>
+              <span>⟶</span>
+              <div>
+                <b>60+</b>
+                October peak
+              </div>
+            </div>
+          </div>
+        </article>
+        <div class="other" id="think-it">
+          <div>
+            <img class="mark think" src="assets/think.svg" alt="Think-it" />
+            <h3>BMW · GAIA-X &amp; Elona</h3>
+            <p>
+              At Think-it, I worked on BMW’s GAIA-X Connectors as a senior frontend developer, then led the
+              development team on Elona.
+            </p>
+          </div>
+          <div>
+            <b dir="ltr"><img src="assets/craft.jpg" width="48" height="48" alt="" />Craft Foundry</b>
+            <h3>Stuart XL</h3>
+            <p>
+              I built a dedicated frontend for bulky deliveries so Stuart’s team could handle large items
+              separately from everyday parcels.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="projects">
+        <div class="heading">
+          <h2>Things I make</h2>
+          <a href="https://github.com/burawi?tab=repositories">
+            All repositories
+            <svg aria-hidden="true"><use href="#out" /></svg>
           </a>
-          <label class="sample">Try the typeface
-            <input dir="rtl" lang="ar" value="سلام" maxlength="24">
-          </label>
         </div>
-        <a href="https://burawi.github.io/naban/read/?code=44247174">
-          <div class="art plant" aria-hidden="true"><img src="assets/olive.svg" alt=""><span>44247174</span></div>
-          <h3>Naban <svg aria-hidden="true"><use href="#out"/></svg></h3>
-          <p>Eight digits fit a plant’s care needs on a small label. Decode the olive tree example or make your own.</p>
+        <div class="projects">
+          <div>
+            <a href="https://burawi.github.io/munfasil/">
+              <div class="art type" aria-hidden="true"><span dir="rtl" lang="ar">أ ب ت</span></div>
+              <h3>
+                Munfasil
+                <svg aria-hidden="true"><use href="#out" /></svg>
+              </h3>
+              <p>
+                A non-cursive Arabic typeface. Each letter keeps the same shape wherever it appears in a word.
+              </p>
+            </a>
+            <label class="sample">
+              Try the typeface
+              <input dir="rtl" lang="ar" value="سلام" maxlength="24" />
+            </label>
+          </div>
+          <a href="https://burawi.github.io/naban/read/?code=44247174">
+            <div class="art plant" aria-hidden="true">
+              <img src="assets/olive.svg" alt="" />
+              <span>44247174</span>
+            </div>
+            <h3>
+              Naban
+              <svg aria-hidden="true"><use href="#out" /></svg>
+            </h3>
+            <p>
+              Eight digits fit a plant’s care needs on a small label. Decode the olive tree example or make
+              your own.
+            </p>
+          </a>
+          <a href="https://burawi.github.io/Le-Jamiade/">
+            <div class="art script" aria-hidden="true">
+              <span lang="fr">Bonjour</span>
+              <span lang="fr-Arab" dir="rtl">بوَنجور</span>
+            </div>
+            <h3>
+              Le Jamiade
+              <svg aria-hidden="true"><use href="#out" /></svg>
+            </h3>
+            <p>
+              A way to write French in Arabic script. Enter a French sentence and see how it looks in another
+              alphabet.
+            </p>
+          </a>
+          <div>
+            <a href="https://github.com/burawi/niqatless">
+              <div class="art niqatless" dir="ltr" aria-hidden="true">
+                <span lang="ar" dir="rtl">مرحبا بالعالم</span>
+              </div>
+              <h3>
+                Niqatless
+                <svg aria-hidden="true"><use href="#out" /></svg>
+              </h3>
+              <p>See how a word looks in Arabic script without dots.</p>
+            </a>
+            <label class="sample">
+              Type in Arabic
+              <input id="dots" lang="ar" dir="rtl" value="مرحبا بالعالم" maxlength="14" />
+            </label>
+          </div>
+          <div>
+            <a href="https://github.com/burawi/imliatJawa">
+              <div class="art imliatJawa" dir="ltr" aria-hidden="true">
+                <span><strong>ثابتة</strong> x = 10<br><strong>إذا</strong> ▸x == 10◂ {<br>  x + 1<br>}</span>
+              </div>
+              <h3>
+                ImliatJawa
+                <svg aria-hidden="true"><use href="#out" /></svg>
+              </h3>
+              <p>An experiment in writing JavaScript with Arabic keywords.</p>
+            </a>
+            <button class="toggle" id="codeSwap">Show JavaScript</button>
+          </div>
+          <div>
+            <a href="https://github.com/burawi/podcast-maker">
+              <div class="art podcast-maker" dir="ltr" aria-hidden="true">
+                <i style="height: 4cqw; --i: 0"></i>
+                <i style="height: 5cqw; --i: 1"></i>
+                <i style="height: 9cqw; --i: 2"></i>
+                <i style="height: 15cqw; --i: 3"></i>
+                <i style="height: 21cqw; --i: 4"></i>
+                <i style="height: 26cqw; --i: 5"></i>
+                <i style="height: 28cqw; --i: 6"></i>
+                <i style="height: 27cqw; --i: 7"></i>
+                <i style="height: 22cqw; --i: 8"></i>
+                <i style="height: 13cqw; --i: 9"></i>
+                <i style="height: 6cqw; --i: 10"></i>
+                <i style="height: 18cqw; --i: 11"></i>
+                <i style="height: 29cqw; --i: 12"></i>
+                <i style="height: 38cqw; --i: 13"></i>
+                <i style="height: 42cqw; --i: 14"></i>
+                <i style="height: 42cqw; --i: 15"></i>
+                <i style="height: 38cqw; --i: 16"></i>
+                <i style="height: 30cqw; --i: 17"></i>
+                <i style="height: 20cqw; --i: 18"></i>
+                <i style="height: 10cqw; --i: 19"></i>
+                <i style="height: 7cqw; --i: 20"></i>
+                <i style="height: 13cqw; --i: 21"></i>
+                <i style="height: 17cqw; --i: 22"></i>
+                <i style="height: 17cqw; --i: 23"></i>
+                <i style="height: 14cqw; --i: 24"></i>
+                <i style="height: 9cqw; --i: 25"></i>
+                <i style="height: 4cqw; --i: 26"></i>
+                <i style="height: 6cqw; --i: 27"></i>
+                <i style="height: 7cqw; --i: 28"></i>
+                <i style="height: 5cqw; --i: 29"></i>
+                <i style="height: 7cqw; --i: 30"></i>
+                <i style="height: 14cqw; --i: 31"></i>
+                <i style="height: 22cqw; --i: 32"></i>
+                <i style="height: 30cqw; --i: 33"></i>
+                <i style="height: 36cqw; --i: 34"></i>
+                <i style="height: 38cqw; --i: 35"></i>
+                <i style="height: 35cqw; --i: 36"></i>
+                <i style="height: 29cqw; --i: 37"></i>
+                <i style="height: 19cqw; --i: 38"></i>
+                <i style="height: 7cqw; --i: 39"></i>
+                <i style="height: 13cqw; --i: 40"></i>
+                <i style="height: 24cqw; --i: 41"></i>
+                <i style="height: 33cqw; --i: 42"></i>
+                <i style="height: 37cqw; --i: 43"></i>
+                <i style="height: 37cqw; --i: 44"></i>
+                <i style="height: 33cqw; --i: 45"></i>
+                <i style="height: 27cqw; --i: 46"></i>
+                <i style="height: 18cqw; --i: 47"></i>
+              </div>
+              <h3>
+                Podcast Maker
+                <svg aria-hidden="true"><use href="#out" /></svg>
+              </h3>
+              <p>Turn audio into video. Try the waveform with a short sample.</p>
+            </a>
+            <button class="toggle" id="sound">Play sample</button>
+          </div>
+        </div>
+        <details class="archive">
+          <summary>Six more projects in education, culture and daily life</summary>
+          <div>
+            <div>
+              <h3>Ruznamer</h3>
+              <p>A timetable generator that works around room and teacher availability.</p>
+            </div>
+            <div>
+              <h3>
+                <a href="https://github.com/burawi/masarat-releases">
+                  Masarat
+                  <svg aria-hidden="true"><use href="#out" /></svg>
+                </a>
+              </h3>
+              <p>School transport operations on Windows.</p>
+            </div>
+            <div>
+              <h3>Annour Classrooms</h3>
+              <p>Attendance tracking for students and teachers.</p>
+            </div>
+            <div>
+              <h3>Mualaqat</h3>
+              <p>A community for Arabic poetry built around 50,000 poems.</p>
+            </div>
+            <div>
+              <h3>Maknaze</h3>
+              <p>A marketplace for secondhand books.</p>
+            </div>
+            <div>
+              <h3>
+                <a href="https://github.com/burawi/Prayer-Times">
+                  Prayer Times
+                  <svg aria-hidden="true"><use href="#out" /></svg>
+                </a>
+              </h3>
+              <p>A multilingual prayer clock for the GNOME desktop.</p>
+            </div>
+          </div>
+        </details>
+      </section>
+      <section id="tools">
+        <h2>Developer tools</h2>
+        <a href="https://github.com/tildah/zinky">
+          <h3>ZinkyJS</h3>
+          <p>My modular Node.js framework, also used in Ruznamer and Maknaze.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
         </a>
-        <a href="https://burawi.github.io/Le-Jamiade/">
-          <div class="art script" aria-hidden="true"><span lang="fr">Bonjour</span><span lang="fr-Arab" dir="rtl">بوَنجور</span></div>
-          <h3>Le Jamiade <svg aria-hidden="true"><use href="#out"/></svg></h3>
-          <p>A way to write French in Arabic script. Enter a French sentence and see how it looks in another alphabet.</p>
+        <a href="https://gitlab.com/tildah/tashfin">
+          <h3>Tashfin</h3>
+          <p>A smaller framework that keeps Zinky’s routing and modules.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
         </a>
-      </div>
-    </section>
-    <section id="tools">
-      <h2>Developer tools</h2>
-      <a href="https://github.com/burawi/tayr"><h3>Tayr</h3><p>Save JavaScript objects to a database with a lightweight Node.js ORM.</p><svg aria-hidden="true"><use href="#out"/></svg></a>
-      <a href="https://github.com/burawi/hayya"><h3>Hayya</h3><p>Write HTTP requests and expected responses in one short config file.</p><svg aria-hidden="true"><use href="#out"/></svg></a>
-      <div class="terminal">
-        <a href="https://github.com/burawi/burawi-cli"><h3>burawi-cli</h3><p>Read my résumé in your terminal with <code>npx burawi info</code>.</p><svg aria-hidden="true"><use href="#out"/></svg></a>
-        <button type="button" hidden>Copy command</button>
-        <small role="status"></small>
-      </div>
-    </section>
-    <section class="contact" id="contact" aria-labelledby="contact-title">
-      <div>
-        <h2 id="contact-title">What’s holding back your company’s growth?</h2>
-        <p>I work with founders who need to hire, give their teams more ownership or expand into a new market. Tell me where you’re stuck and I’ll suggest a first step.</p>
-        <a class="button" href="https://www.linkedin.com/in/burawi-ben-ammar/">Message me on LinkedIn <svg aria-hidden="true"><use href="#out"/></svg></a>
-      </div>
-      <div class="referral">
-        <h3>Know a founder I could help?</h3>
-        <label for="intro">Edit this introduction before you send it.</label>
-        <textarea spellcheck="false" id="intro" rows="6">I’d like to introduce you to Burawi Ben Ammar. He helps founders build teams and grow their companies. Would you like me to connect you?
+        <a href="https://github.com/burawi/tatabot">
+          <h3>Tatabot</h3>
+          <p>Validate JSON in JavaScript with composable rules.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
+        </a>
+        <a href="https://github.com/burawi/arabic-formatter">
+          <h3>Arabic Formatter</h3>
+          <p>Prepare Arabic text for displays that use fixed letter shapes.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
+        </a>
+        <a href="https://github.com/burawi/tayr">
+          <h3>Tayr</h3>
+          <p>Save JavaScript objects to a database with a lightweight Node.js ORM.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
+        </a>
+        <a href="https://github.com/burawi/hayya">
+          <h3>Hayya</h3>
+          <p>Write HTTP requests and expected responses in one short config file.</p>
+          <svg aria-hidden="true"><use href="#out" /></svg>
+        </a>
+        <div class="terminal">
+          <a href="https://github.com/burawi/burawi-cli">
+            <h3>burawi-cli</h3>
+            <p>
+              Read my résumé in your terminal with
+              <code>npx burawi info</code>
+              .
+            </p>
+            <svg aria-hidden="true"><use href="#out" /></svg>
+          </a>
+          <button type="button" hidden>Copy command</button>
+          <small role="status"></small>
+        </div>
+      </section>
+      <section class="human">
+        <h2>How I lead</h2>
+        <p>
+          I want engineers to be able to make decisions without waiting for me. At Armada, that meant giving
+          people a whole project to lead and a clear goal for the quarter.
+        </p>
+        <p>
+          Outside work, I’ve taught Node.js to students in Sousse, judged a competition on making education
+          accessible during the pandemic and given a TunisianJS talk about writing JavaScript in Arabic.
+        </p>
+      </section>
+      <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div>
+          <h2 id="contact-title">What are you trying to build?</h2>
+          <p>
+            Starting a company, building your first product or growing an engineering team? Tell me where
+            you’re stuck. We can talk through a first step or arrange a call.
+          </p>
+          <a class="button" href="https://www.linkedin.com/in/burawi-ben-ammar/">
+            Message me on LinkedIn
+            <svg aria-hidden="true"><use href="#out" /></svg>
+          </a>
+        </div>
+        <div class="referral">
+          <h3>Know a founder I could help?</h3>
+          <label for="intro">Edit this introduction before you send it.</label>
+          <textarea spellcheck="false" id="intro" rows="6">
+I’d like to introduce you to Burawi Ben Ammar. He helps founders build teams and grow their companies. Would you like me to connect you?
 https://burawi.github.io/</textarea>
-        <div class="actions">
-          <button class="button dark" type="button" hidden>Copy intro</button>
-          <a href="mailto:?subject=Introduction%20to%20Burawi%20Ben%20Ammar&amp;body=I%E2%80%99d%20like%20to%20introduce%20you%20to%20Burawi%20Ben%20Ammar.%20He%20helps%20founders%20build%20teams%20and%20grow%20their%20companies.%20Would%20you%20like%20me%20to%20connect%20you%3F%0Ahttps%3A//burawi.github.io/">Share by email <svg aria-hidden="true"><use href="#out"/></svg></a>
+          <div class="actions">
+            <button class="button dark" type="button" hidden>Copy intro</button>
+            <a
+              href="mailto:?subject=Introduction%20to%20Burawi%20Ben%20Ammar&amp;body=I%E2%80%99d%20like%20to%20introduce%20you%20to%20Burawi%20Ben%20Ammar.%20He%20helps%20founders%20build%20teams%20and%20grow%20their%20companies.%20Would%20you%20like%20me%20to%20connect%20you%3F%0Ahttps%3A//burawi.github.io/"
+            >
+              Share by email
+              <svg aria-hidden="true"><use href="#out" /></svg>
+            </a>
+          </div>
+          <small role="status"></small>
+          <noscript>The email link opens the original text. Paste your edits into the draft.</noscript>
         </div>
-        <small role="status"></small>
-        <noscript>The email link opens the original text. Paste your edits into the draft.</noscript>
-      </div>
-    </section>
-  </main>
-  <footer>
-    <a href="#top"><img src="assets/bb.svg" width="40" height="26" alt=""> Burawi Ben Ammar</a>
-    <nav aria-label="Social"><a href="https://github.com/burawi">GitHub</a><a href="https://www.linkedin.com/in/burawi-ben-ammar/">LinkedIn</a><a href="https://burawi.medium.com/">Medium</a></nav>
-  </footer>
-</body>
+      </section>
+    </main>
+    <footer>
+      <a href="#top">
+        <img src="assets/bb.svg" width="40" height="26" alt="" />
+        Burawi Ben Ammar
+      </a>
+      <nav aria-label="Social">
+        <a href="https://github.com/burawi">GitHub</a>
+        <a href="https://www.linkedin.com/in/burawi-ben-ammar/">LinkedIn</a>
+        <a href="https://gitlab.com/burawi.ba">GitLab</a>
+        <a href="https://burawi.medium.com/">Medium</a>
+      </nav>
+    </footer>
+  </body>
 </html>

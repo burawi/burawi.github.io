@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 266 52" fill="#071134"><defs>
+ <linearGradient id="a" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#42f6ff"/><stop offset="1" stop-color="#1480ff"/></linearGradient>
+ <linearGradient id="b" x1="0" x2="1" y1=".2" y2=".8"><stop stop-color="#0848d9"/><stop offset="1" stop-color="#5770ff"/></linearGradient>
+ <linearGradient id="c" x1=".2" x2=".75" y1="0" y2="1"><stop stop-color="#3ae1ff"/><stop offset="1" stop-color="#2d53fa"/></linearGradient></defs>
+ <path d="M1 48V10Q1 2 8 2q3 0 6 3l3 3v32l-9 8Z" fill="url(#a)"/>
+ <path d="m14 5 17 17 17-17-1 21-12 12q-4 4-8 0L14 25Z" fill="url(#b)"/>
+ <path d="m31 22 17-17q3-3 6-3 7 0 7 8v38h-7l-8-8V26L35 38q-3 3-6 2Z" fill="url(#c)"/>
+ <circle cx="31" cy="6.8" r="5.8" fill="#47edff"/><g transform="translate(73 6)" fill-rule="evenodd">
+ <path d="M0 34V0h8l10 16L28 0h8v34h-7.6V12L18 28 7.6 12v22Z"/>
+ <path transform="translate(40 9)" d="M19 2V0h7v25h-7v-2C10 30 0 23 0 12.5S10-5 19 2Zm-.4 10.5c0-8.7-11.2-8.7-11.2 0s11.2 8.7 11.2 0Z"/>
+ <path d="M71 9h7.5v26q0 10-12 9v-6q4.5 0 4.5-4Z"/>
+ <circle cx="74.7" cy="2" r="4.15" fill="#32caff"/>
+ <path transform="translate(82 9)" d="M25 15H7c1 5 7 6 11 2l6 3Q20 26 13 26C-5 26-4-1 13-1 22-1 26 6 25 15ZM7 10h11c-1-6.5-10-6.5-11 0Z"/>
+ <path transform="translate(111 9)" d="M0 0h7v3c5-6 17-5 17 7v15h-7V11c0-6-9.6-6-9.6.4V25H0Z"/><path transform="translate(139 9)" d="M0 0h7v3c5-6 17-5 17 7v15h-7V11c0-6-9.6-6-9.6.4V25H0Z"/><path transform="translate(166 9)" d="M19 2V0h7v25h-7v-2C10 30 0 23 0 12.5S10-5 19 2Zm-.4 10.5c0-8.7-11.2-8.7-11.2 0s11.2 8.7 11.2 0Z"/>
+</g></svg>

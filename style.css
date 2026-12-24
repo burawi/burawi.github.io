@@ -1645,6 +1645,9 @@ dialog img {
 h1 u:after {
   bottom: 0.066em;
 }
+:lang(ar):root #intro-title u:after {
+  bottom: -0.23em;
+}
 header {
   position: sticky;
   top: 0;

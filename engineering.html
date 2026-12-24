@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Engineering at Armada · Burawi Ben Ammar</title>
+    <meta name="twitter:card" content="summary" />
+    <meta name="theme-color" content="#faf9f5" />
+    <link rel="icon" href="assets/bb.svg" />
+    <link rel="stylesheet" href="style.css" />
+    
+  </head>
+  <body id="top">
+    <svg width="0" height="0" class="symbols" aria-hidden="true">
+      <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14" /></symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="M12 2v19m-8-8 8 8 8-8" /></symbol>
+      <symbol id="link" viewBox="0 0 24 24">
+        <path d="M10 14a5 5 0 0 0 7 0l4-4a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-4 4a5 5 0 0 0 7 7l2-2" />
+      </symbol>
+    </svg>
+    <header>
+      <a href="index.html" aria-label="Burawi Ben Ammar home">
+        <img src="assets/bb.svg" width="54" height="36" alt="" />
+      </a>
+      <nav aria-label="Main">
+        <a href="index.html#work">Work</a>
+        <a href="index.html#approach">Approach</a>
+        <a href="index.html#contact">Contact</a>
+        <a class="language" href="engineering-ar.html" hreflang="ar" lang="ar">العربية</a>
+      </nav>
+    </header>
+    <main>
+      <a class="back" href="index.html#armada">← Main site</a>
+        <article class="notes"><h1>Engineering at Armada</h1><section class="fieldnote" id="partner-test">
+          <div class="stamp">Armada · Partner onboarding · April 2026</div>
+          <h2>A simulated delivery in about 30 seconds</h2>
+          <ol><li><strong>Merchant</strong>Creates a test key in the business app.</li><li><strong>Partner</strong>Sends an order through the usual connection with that key.</li><li><strong>Armada</strong>Simulates the trip in about 30 seconds. No driver is sent and the wallet stays untouched.</li></ol>
+          <p>I built the first versions of the four tools below with Claude. The release history shows my changes.</p>
+          <div class="evidence"><a href="https://github.com/armadadelivery/armada-node">Armada’s test guide ↗</a><a href="https://github.com/armadadelivery/armada-node/commit/82a2215ea663057b6eb4294758b46aa8c9a48a36">My change ↗</a><a dir="ltr" lang="en" href="https://github.com/armadadelivery/armada-node/commit/26252184833d28ae05e133555fa24ac7fb02f2f9">TypeScript ↗</a><a dir="ltr" lang="en" href="https://github.com/armadadelivery/armada-php/commit/5d50b270718bc7a564e1356f25cda39c5d01fa57">PHP ↗</a><a dir="ltr" lang="en" href="https://github.com/armadadelivery/sdk-go/commit/16c5f2fb5aa15ad01089497d73e91f972c8e4b1f">Go ↗</a><a dir="ltr" lang="en" href="https://github.com/armadadelivery/armada-cli/commit/2bac9dc8b5f6709beb839223370035c1c3b39339">CLI ↗</a></div>
+        </section>
+        <aside class="trail">
+            <h2>Armada on Google Play</h2>
+            <div class="store"><a href="https://play.google.com/store/apps/details?id=com.armadadelivery.driver"><strong dir="ltr">10,000+</strong>Armada Driver ↗</a><a href="https://play.google.com/store/apps/details?id=com.armadanow"><strong dir="ltr">500+</strong>Armada Now ↗</a><span>Lifetime Android downloads shown on Google Play in December 2026. The driver app was a separate rebuild.</span></div>
+            <p>On Shopify, merchants in Saudi Arabia can match store locations to Armada branches and track the order.</p>
+            <div class="evidence"><a href="https://www.foodics.com/portfolio/armada-delivery-solutions/">Armada on Foodics ↗</a><a href="https://apps.shopify.com/armada-delivery-solutions">Shopify listing ↗</a></div>
+          </aside>
+<div class="fix"><h2>How I fixed a failing build check</h2>
+            <p>In April 2026, I released Armada’s Go toolkit with AI assistance. Its first automated build failed. Six checks triggered by code changes failed between April 16 and June 7. One problem was a check that expected a file that can be absent. I fixed the check on June 7 and the build passed on all three versions of Go.</p><div class="evidence"><a href="https://github.com/armadadelivery/sdk-go/actions/runs/24529612982">First failure ↗</a><a href="https://github.com/armadadelivery/sdk-go/commit/7bca385944586346b065f9fad0704b047a82203d">My fix ↗</a><a href="https://github.com/armadadelivery/sdk-go/actions/runs/27090384066">Three passing builds ↗</a></div>
+          </div>
+          
+          <aside class="podcast"><p>“Burawi shared valuable insights on his code review and testing approach in large-scale projects.”</p>
+          <a href="https://music.amazon.in/podcasts/bcb97a27-09aa-4ad9-aace-cbf7b008218d/github%27s-tunisian-community-podcast">GitHub’s Tunisian Community · Sahriya, episode 4 ↗</a></aside>
+        <a class="back" href="index.html#armada">← Back to the team story</a></article>
+</main>
+    <footer>
+      <a href="#top">
+        <img src="assets/bb.svg" width="40" height="26" alt="" />
+        Burawi Ben Ammar
+      </a>
+      <nav aria-label="Social">
+        <a href="https://github.com/burawi">GitHub</a>
+        <a href="https://www.linkedin.com/in/burawi-ben-ammar/">LinkedIn</a>
+        <a href="https://gitlab.com/burawi.ba">GitLab</a>
+        <a href="https://burawi.medium.com/">Medium</a>
+      </nav>
+    </footer>
+  </body>
+</html>

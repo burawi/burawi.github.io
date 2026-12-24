@@ -46,16 +46,6 @@ copy.addEventListener("click", () => {
   copyText(field, feedback, arabic ? "تم نسخ الرسالة." : "Introduction copied.");
 });
 
-const command = document.querySelector(".terminal button");
-command.hidden = false;
-command.addEventListener("click", () => {
-  copyText(
-    document.querySelector(".terminal code"),
-    document.querySelector(".terminal small"),
-    arabic ? "تم نسخ الأمر." : "Command copied.",
-  );
-});
-
 // Keep text and outcomes available at every scroll position.
 const motion = matchMedia("(prefers-reduced-motion: reduce)");
 const stages = [...document.querySelectorAll(".stage")];
@@ -124,95 +114,120 @@ modal.onclick = (e) => {
   if (e.target !== modal.querySelector("img")) modal.close();
 };
 
-// Based on burawi/niqatless, javascript/nodejs/index.js
-const dots = document.querySelector("#dots");
-const equivalents = {
-  أإآ: "ا",
-  ءًٌٍَُِّْ: "",
-  بنتث: "ٮ",
-  خج: "ح",
-  ذ: "د",
-  ز: "ر",
-  ش: "س",
-  ض: "ص",
-  ظ: "ط",
-  غ: "ع",
-  ف: "ڡ",
-  ق: "ٯ",
-  ة: "ه",
-  ؤ: "و",
-  يئ: "ى",
-};
-function renderText() {
-  let value = dots.value.replace(/ن(?=\s|$)/g, "ں");
-  for (const [set, replacement] of Object.entries(equivalents)) {
-    value = value.replace(new RegExp("[" + set + "]", "g"), replacement);
+
+
+{
+  const panel = document.querySelector(".decision");
+  const numbers = [...panel.querySelectorAll('input[type=number]')];
+  const errorsIncreased = panel.querySelector('.guard input');
+  const result = panel.querySelector('output');
+  const local = (en,ar) => arabic ? ar : en;
+  const quantity = new Intl.NumberFormat(local('en','ar'), {maximumFractionDigits:2});
+  function showEstimate(){
+    const display = (value,note) => {
+      result.querySelector('strong').textContent = value;
+      result.querySelector('span').textContent = note;
+    };
+    const invalid = numbers.find(n=>!n.validity.valid);
+    if(invalid){
+      display(local('Check the numbers','راجع الأرقام'),local('Use a whole number from '+invalid.min+' to '+invalid.max+' for '+invalid.parentElement.textContent.toLowerCase()+'.','أدخل عددًا صحيحًا من '+invalid.min+' إلى '+invalid.max+' في خانة '+invalid.parentElement.textContent+'.'));
+      return;
+    }
+    const [total,saved,support] = numbers.map(n=>n.valueAsNumber);
+    const minutes = total * (saved-support);
+    const amount = quantity.format(Math.abs(minutes)/60);
+    const label = minutes === 0 ? local('No time saved','لم نوفّر وقتًا') :
+      minutes > 0 ? local(amount+' '+(minutes===60?'hour':'hours')+' saved per month','التوفير الشهري بالساعات · '+amount) :
+      local(amount+' extra '+(minutes===-60?'hour':'hours')+' per month','العبء الشهري الإضافي بالساعات · '+amount);
+    display(label, errorsIncreased.checked ?
+      local('Pause here. Fix the new errors and repeat the test before expanding.','نتوقّف هنا ونعالج الأخطاء الجديدة ثم نعيد التجربة قبل التوسّع.') :
+      minutes<=0 ? local('Keep the old process for now. Ask support which step is creating the extra work.','نُبقي على المسار السابق مؤقّتًا ونسأل فريق الدعم عن الخطوة التي تستهلك وقته.') :
+      local('Test with a second partner. Check that their first order also arrives sooner before rolling this out.','نجرّب مع شريك ثانٍ ونتحقّق من أنّ طلبه الأوّل يصل في وقت أقصر قبل تعميم التغيير.'));
   }
-  const preview = document.querySelector(".niqatless span");
-  preview.textContent = value;
-  preview.style.fontSize = (value.length > 9 ? 10 : 15) + "cqw";
-}
-dots.oninput = renderText;
-renderText();
-const program = document.querySelector(".imliatJawa span");
-const original = program.innerHTML;
-const swap = document.querySelector("#codeSwap");
-const label = swap.textContent;
-swap.onclick = () => {
-  const showJS = swap.textContent === label;
-  program.innerHTML = showJS
-    ? "<strong>const</strong> x = 10\n<strong>if</strong> (x == 10) {\n  x + 1\n}"
-    : original;
-  swap.textContent = showJS ? (arabic ? "اعرض العربية" : "Show Arabic") : label;
-};
-const play = document.querySelector("#sound");
-const soundLabel = play.textContent;
-const visual = document.querySelector(".podcast-maker");
-let audio;
-function stopSound() {
-  if (audio) audio.close();
-  audio = null;
-  play.textContent = soundLabel;
-  visual.classList.remove("playing");
-  for (const bar of visual.children) bar.style.removeProperty("transform");
-}
-play.onclick = () => {
-  if (audio) return stopSound();
-  const ctx = (audio = new AudioContext());
-  ctx.resume();
-  play.textContent = arabic ? "إيقاف" : "Stop sample";
-  visual.classList.add("playing");
-  const analyser = ctx.createAnalyser();
-  analyser.fftSize = 2048;
-  analyser.smoothingTimeConstant = 0.72;
-  analyser.connect(ctx.destination);
-  const data = new Uint8Array(analyser.frequencyBinCount);
-  function animate() {
-    if (ctx !== audio || motion.matches) return;
-    analyser.getByteFrequencyData(data);
-    Array.from(visual.children).forEach((bar, i) => {
-      const level = data[4 + (i % 35)] / 255;
-      bar.style.transform = "scaleY(" + (0.38 + level * 1.36) + ")";
-    });
-    requestAnimationFrame(animate);
-  }
-  animate();
-  const notes = [330, 494, 659, 740, 494, 659, 440, 330];
-  notes.forEach((freq, i) => {
-    const osc = ctx.createOscillator(),
-      gain = ctx.createGain();
-    osc.frequency.value = freq;
-    const start = ctx.currentTime + i * 0.34;
-    gain.gain.setValueAtTime(0, start);
-    gain.gain.linearRampToValueAtTime(0.08, start + 0.02);
-    gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.61);
-    osc.connect(gain).connect(analyser);
-    osc.start(start);
-    osc.stop(start + 0.62);
-    if (i === notes.length - 1)
-      osc.onended = () => {
-        if (audio === ctx) stopSound();
-      };
+  panel.addEventListener('input',showEstimate);
+  panel.querySelector('button').addEventListener('click',()=>{
+    numbers.forEach(n=>n.value=n.defaultValue);
+    errorsIncreased.checked=false;
+    showEstimate();
   });
-};
-window.addEventListener("pagehide", stopSound);
+  panel.hidden=false;
+  showEstimate();
+}
+{
+  const paper = document.querySelector('.paper');
+  paper.hidden = false;
+  paper.addEventListener('click',()=>{
+    const invalid = document.querySelector('.drivers input:invalid');
+    if(invalid){ invalid.reportValidity(); return; }
+    document.body.classList.add("pilotprint");
+    window.print();
+  });
+}
+{
+  const printGuide = document.querySelector('.orgpaper');
+  printGuide.hidden = false;
+  printGuide.addEventListener('click',()=>{
+    document.body.classList.add('orgprint');
+    window.print();
+  });
+  document.querySelector('.paper').addEventListener('click',()=>document.body.classList.remove('orgprint'),true);
+  window.addEventListener('afterprint',()=>document.body.classList.remove('orgprint'));
+}
+{
+  const team=document.querySelector('.snapshots');
+  const caption=team.querySelector('.reflection'), end=caption.textContent;
+  team.querySelector('.eras').hidden=false;
+  for (const button of team.querySelectorAll('button')) {
+    button.addEventListener('click',()=>{
+      const first=button.dataset.era==='before';
+      team.querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',String(el===button)));
+      team.querySelector('.startteam').hidden=!first;
+      team.querySelector('#after-team').hidden=first;
+      caption.textContent=first?(arabic?'بدأنا بلوحة مشتركة توضّح من يتولّى كلّ مهمّة.':'Our first change was a shared board that made the person responsible visible.'):end;
+      schedule();
+    });
+  }
+}
+{
+  const queue=document.querySelector('.queue');
+  const buttons=queue.querySelectorAll('button');
+  const status=queue.querySelector('output');
+  const mixed=status.innerText;
+  buttons.forEach((button,index)=>button.addEventListener('click',()=>{
+    buttons.forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+    queue.classList.toggle('separate',index===1);
+    status.textContent=index===0?mixed:arabic?'تظهر الشحنتان الكبيرتان فقط في قائمة الفريق.':'Both large items are in the team’s own queue.';
+  }));
+}
+{
+  const form=document.querySelector('.guide');
+  const rulePrint=()=>document.body.classList.remove('ruleprint');
+  const fill=()=>form.querySelectorAll('input').forEach(input=>{
+    const val=input.value.trim();
+    input.setCustomValidity(val?'':arabic?'أكمل الحقل':'Fill in this field');
+    form.querySelector('[data-k="'+input.name+'"]').textContent=val||'…';
+  });
+  form.addEventListener('input',fill);
+  form.addEventListener('reset',()=>requestAnimationFrame(fill));
+  form.addEventListener('submit',e=>e.preventDefault());
+  form.querySelector('.save').addEventListener('click',()=>{
+    fill();
+    if(!form.reportValidity())return;
+    document.body.classList.remove('orgprint');
+    document.body.classList.add('ruleprint');
+    window.print();
+  });
+  document.querySelectorAll('.orgpaper,.paper').forEach(b=>b.addEventListener('click',rulePrint,true));
+  window.addEventListener('afterprint',rulePrint);
+  form.hidden=false;
+  fill();
+}
+
+{
+ const bio=document.querySelector('.savebio');
+ const resetPrint=()=>document.body.classList.remove('pilotprint','ruleprint','orgprint');
+ bio.hidden=false;
+ bio.addEventListener('click',()=>{resetPrint();window.print()});
+ window.addEventListener('afterprint',resetPrint);
+ for (const button of document.querySelectorAll('.orgpaper,.save')) button.addEventListener('click',()=>document.body.classList.remove('pilotprint'),true);
+}
